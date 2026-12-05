@@ -25,7 +25,7 @@ const About = () => {
         <div className="social-menu">
           <ul>
             <li>
-              <a href="https://github.com/THE12X" target="_blank" rel="noreferrer" title="GitHub">
+              <a href="https://github.com/mrx12dev" target="_blank" rel="noreferrer" title="GitHub">
                 <i className="fa-brands fa-github"></i>
               </a>
             </li>
